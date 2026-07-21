@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2129"/>
+      <stop offset="100%" stop-color="#0a0c0f"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="25%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#3fa9c7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#3fa9c7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg2)"/>
+  <rect width="800" height="600" fill="url(#glow2)"/>
+  <g stroke="#cdd3da" stroke-width="2.5" fill="none" opacity="0.8">
+    <rect x="140" y="240" width="110" height="150"/>
+    <rect x="270" y="240" width="110" height="150"/>
+    <rect x="400" y="240" width="110" height="150"/>
+    <rect x="140" y="410" width="370" height="20"/>
+    <path d="M150 260 L240 260 M150 300 L240 300 M150 340 L240 340"/>
+    <path d="M280 260 L370 260 M280 300 L370 300 M280 340 L370 340"/>
+    <path d="M410 260 L500 260 M410 300 L500 300 M410 340 L500 340"/>
+    <path d="M560 430 L560 260 L660 260 L660 430 Z"/>
+  </g>
+  <text x="60" y="500" font-family="Inter, sans-serif" font-size="15" letter-spacing="3" fill="#8a95a1">WAREHOUSE</text>
+  <text x="60" y="530" font-family="Inter, sans-serif" font-size="13" fill="#5b6470">Photo coming soon — finished goods &amp; dispatch</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2129"/>
+      <stop offset="100%" stop-color="#0a0c0f"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f2a93b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f2a93b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg3)"/>
+  <rect width="800" height="600" fill="url(#glow3)"/>
+  <g stroke="#f2a93b" stroke-width="2.5" fill="none" opacity="0.85">
+    <circle cx="330" cy="300" r="90"/>
+    <circle cx="330" cy="300" r="35"/>
+    <g>
+      <path d="M330 190 L330 160 M330 440 L330 410 M220 300 L190 300 M470 300 L440 300"/>
+      <path d="M251 221 L230 200 M409 221 L430 200 M251 379 L230 400 M409 379 L430 400"/>
+    </g>
+    <circle cx="530" cy="230" r="42"/>
+    <circle cx="530" cy="230" r="15"/>
+    <path d="M530 175 L530 155 M530 305 L530 285 M462 230 L442 230 M598 230 L618 230"/>
+  </g>
+  <text x="60" y="500" font-family="Inter, sans-serif" font-size="15" letter-spacing="3" fill="#8a95a1">MACHINERY</text>
+  <text x="60" y="530" font-family="Inter, sans-serif" font-size="13" fill="#5b6470">Photo coming soon — in-house tooling &amp; finishing</text>
+</svg>

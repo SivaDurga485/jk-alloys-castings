@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+/* @fontsource/big-shoulders-display@5.3.0 ships a broken "exports" map for its
+   per-weight CSS subpaths (resolves to a nonexistent double extension), so its
+   weights are declared by hand here against the package's /files/* woff2s instead. */
+@font-face {
+  font-family: "Big Shoulders Display";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("@fontsource/big-shoulders-display/files/big-shoulders-display-latin-700-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Big Shoulders Display";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("@fontsource/big-shoulders-display/files/big-shoulders-display-latin-800-normal.woff2")
+    format("woff2");
+}
+
+@theme {
+  /* Temper scale — the color steel takes as it heats and cools, our one accent system */
+  --color-ink: #0a0c0f;
+  --color-iron: #14171d;
+  --color-iron-light: #1d2129;
+  --color-pour: #ff5a1f;
+  --color-pour-light: #ff8b52;
+  --color-temper: #f2a93b;
+  --color-quench: #3fa9c7;
+  --color-quench-deep: #2c7a95;
+  --color-steel: #8a95a1;
+  --color-mist: #cdd3da;
+
+  --font-display: "Big Shoulders Display", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --animate-drift: drift 18s ease-in-out infinite;
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(2%, -3%, 0) scale(1.04); }
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-ink);
+  color: var(--color-mist);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-pour);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-temper);
+  outline-offset: 3px;
+}
+
+@layer components {
+  .input {
+    width: 100%;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: var(--color-ink);
+    padding: 0.75rem 1rem;
+    font-size: 0.9375rem;
+    color: var(--color-mist);
+  }
+  .input::placeholder {
+    color: var(--color-steel);
+  }
+  .input:focus {
+    outline: none;
+    border-color: var(--color-quench);
+  }
+}
+
+/* thin brushed-metal grain, sits above section backgrounds */
+.grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
