@@ -6,17 +6,17 @@ const facilities = [
   {
     title: "Manufacturing Unit",
     description: "Furnaces, moulding lines and in-house metallurgy running Aluminium, Stainless Steel and Gunmetal alloys.",
-    image: "/images/facility-manufacturing.svg",
+    image: `${import.meta.env.BASE_URL}images/facility-manufacturing.svg`,
   },
   {
     title: "Warehouse",
     description: "Finished-goods storage and dispatch, stocked for wholesale volumes and quick turnarounds.",
-    image: "/images/facility-warehouse.svg",
+    image: `${import.meta.env.BASE_URL}images/facility-warehouse.svg`,
   },
   {
     title: "Machinery",
     description: "In-house tooling and finishing equipment for tight-tolerance, ready-to-fit components.",
-    image: "/images/facility-machinery.svg",
+    image: `${import.meta.env.BASE_URL}images/facility-machinery.svg`,
   },
 ];
 
